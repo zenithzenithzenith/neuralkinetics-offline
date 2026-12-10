@@ -1,5 +1,7 @@
 # NeuralKinetics — cybernetics made organic
 
+**Live demo:** https://zenithzenithzenith.github.io/neuralkinetics-offline/
+
 A concept landing page for a fictional cybernetics company. Full-bleed hero
 footage, oversized display type set in Outfit, and a short editorial sequence
 covering the company's three pillars — advanced bionics, cognitive AI, adaptive
